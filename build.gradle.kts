@@ -14,7 +14,7 @@ plugins {
     kotlin("jvm") apply false
     kotlin("plugin.serialization") apply false
     kotlin("plugin.spring") apply false
-    id("org.jlleitschuh.gradle.ktlint") version "14.2.0"
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.0"
     id("org.jetbrains.kotlinx.kover") version "0.9.11"
     id("org.jetbrains.dokka") version "2.3.0"
     id("org.cyclonedx.bom") version "3.6.1" apply false
