@@ -70,7 +70,7 @@ subprojects {
         }
         dependencies {
             val langChain4jVersion = "1.9.1"
-            val langChain4jEmbeddingVersion = "1.25.0-beta35"
+            val langChain4jEmbeddingVersion = "1.25.1-beta35"
             val jacksonVersion = "3.1.4"
             val springCloudVersion = "1.0.0-M6"
 
